@@ -4,6 +4,7 @@ Maltego plugin which is used to find all the accounts forwarded by a Telegram us
 ## Example of use
 
 ![](https://user-images.githubusercontent.com/128547363/233212976-cf17fe5c-3e38-48cf-93f6-4c41cd64026f.gif)
+_Loading times have been sped up as part of this gif._
 
 ## Installation
 
