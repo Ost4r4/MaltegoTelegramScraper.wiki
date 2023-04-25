@@ -58,6 +58,6 @@ Right-click, choose Local transform and launch the transformation
 
 If you want two or three levels of scrapping, you can either start over or automate it with "machines"
 
-![](https://user-images.githubusercontent.com/128547363/233214447-3ce6cfc8-ea08-4134-8211-f1fbdbf3b68b.png)
+![](https://user-images.githubusercontent.com/128547363/234405410-d0286094-bbe6-43eb-b4a9-54ed5472c3f2.png)
 
 GLHF !
